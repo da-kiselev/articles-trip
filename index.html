@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<title>Артикли в поездке</title>
+<meta name="claude:search" content="Тренажёр по английским артиклям a, an, the для уровня A2 на материале поездки в Японию. Схема из трёх вопросов, затем задания: выбрать артикль, заполнить диалоги, перевести. В конце короткий итог, что повторить. Иллюстрация с поездом и горой Фудзи. English articles trainer, grammar practice.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=M+PLUS+Rounded+1c:wght@700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#12162b);--ink:light-dark(#1b2347,#eef0fb);--soft:light-dark(#fbe3d6,#232a4d);--line:light-dark(#c9cde0,#465082);--blue:light-dark(#263c8a,#a9b9ff);--onblue:light-dark(#fff,#12162b);--red:light-dark(#c4311f,#ff8f7d);--ok:light-dark(#0b6b62,#74d8ca);--mute:light-dark(#525a7d,#b3b9d8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"M PLUS Rounded 1c","Golos Text",sans-serif;font-weight:800;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,6vw,52px);color:#1b2347}h2{font-size:28px;margin-bottom:8px}h3{font-size:19px}
+p{margin:0 0 12px;max-width:66ch}
+header{position:relative;background:#f7c3a4}
+header svg{display:block;width:100%;height:clamp(260px,38vw,400px)}
+header div{position:absolute;top:clamp(18px,3vw,36px);left:max(5vw,16px);right:16px;color:#1b2347}
+header p{margin-top:8px;max-width:34ch}
+nav{display:flex;gap:4px;overflow-x:auto;background:light-dark(#263c8a,#1d2650);padding:0 max(4vw,8px)}
+nav a{flex:none;color:#fff;text-decoration:none;padding:12px;min-height:48px;border-bottom:4px solid transparent;font-weight:500}
+nav a[aria-current]{border-color:#ff9c86}
+main{padding:clamp(24px,4vw,48px) max(5vw,16px) 72px;max-width:1080px;margin:auto}
+button,select,input{font:inherit;color:inherit}
+button{min-height:46px;padding:8px 18px;border-radius:23px;border:2px solid var(--blue);background:transparent;cursor:pointer;font-weight:600}
+button.go{background:var(--blue);color:var(--onblue)}button:disabled{cursor:default;opacity:.55}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.row button[aria-pressed=true]{background:var(--blue);color:var(--onblue)}
+.line{list-style:none;margin:20px 0;padding:0}
+.line li{position:relative;padding:0 0 22px 48px}
+.line li::before{content:"";position:absolute;left:9px;top:3px;width:22px;height:22px;box-sizing:border-box;border-radius:50%;border:5px solid var(--line);background:var(--bg);z-index:1}
+.line li:not(:last-child)::after{content:"";position:absolute;left:16px;top:8px;bottom:-6px;width:8px;background:var(--line)}
+.line li.pass::before{border-color:var(--blue)}.line li.pass::after{background:var(--blue)}
+.line li.stop::before{border-color:var(--red);background:var(--red)}
+.line li.stop{color:var(--ink)}.line li.stop h3{color:var(--red)}
+.line p{margin:2px 0 0}
+.en{font-weight:600}
+.box{background:var(--soft);border-radius:16px;padding:18px 20px;margin:18px 0}
+.box p:last-child{margin:0}
+.two .box{margin:0}.two ul{margin:8px 0 0;padding-left:20px}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}
+.dots button{width:44px;min-height:44px;padding:0;border-color:var(--line);font-weight:500}
+.dots button[aria-current]{border-color:var(--blue);background:var(--blue);color:var(--onblue)}
+.dots .good:not([aria-current]){border-color:var(--ok);color:var(--ok)}.dots .bad:not([aria-current]){border-color:var(--red);color:var(--red)}
+.q{font-size:clamp(22px,3.6vw,30px);line-height:1.4;font-weight:500;margin:22px 0;max-width:none}
+.gap{display:inline-block;min-width:2.2em;border-bottom:3px solid var(--red);text-align:center;color:var(--red);font-weight:600}
+.fb{min-height:84px;margin:14px 0}.fb b{color:var(--red)}.fb.good b{color:var(--ok)}
+.dlg{line-height:2.5;margin:0 0 4px;max-width:none}
+select{min-height:40px;border:2px solid var(--line);border-radius:10px;background:var(--bg);padding:2px 6px;font-size:16px;font-weight:600}
+select.good{border-color:var(--ok)}select.bad{border-color:var(--red)}
+input{width:100%;max-width:620px;min-height:50px;border:2px solid var(--line);border-radius:12px;background:var(--bg);padding:8px 14px}
+.fb ul{margin:6px 0;padding-left:20px}
+@media(max-width:600px){header p{max-width:185px;line-height:1.35}}
+.text{border-top:2px solid var(--line);padding-top:20px;margin-top:28px}
+</style></head><body>
+<header>
+<svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7c3a4"/><stop offset="1" stop-color="#fdeadd"/></linearGradient><linearGradient id="fj" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7387c4"/><stop offset="1" stop-color="#4a5da3"/></linearGradient><linearGradient id="tr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#d3daec"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0h1200v400H0z"/><circle cx="905" cy="105" r="52" fill="#e2503c"/>
+<path fill="url(#fj)" d="M330 320Q560 250 668 118q32-12 74 0Q850 250 1090 320z"/>
+<path fill="#fff" d="M668 118q32-12 74 0 22 30 46 56l-26-8-14 22-24-20-20 26-22-26-22 16-8-18-26 10q22-28 42-58z"/>
+<path fill="#a9b4dc" d="M0 292q180-46 380 4t420-8 400 10v110H0z"/>
+<path fill="#263c8a" d="M0 326q300-24 620-4t580-8v90H0z"/>
+<path fill="#8b93b5" d="M0 366h1200v34H0z"/><path fill="#1b2347" d="M0 366h1200v5H0z"/>
+<path fill="url(#tr)" d="M1200 292H560q-70 0-130 32-40 20-52 34 0 8 14 8h808z"/>
+<path fill="#263c8a" d="M1200 336H452q-34 0-62 14l-8 6h818z"/>
+<path fill="#1b2347" d="M548 300q-36 2-66 18h52q8 0 10-6z"/>
+<g fill="#1b2347"><rect x="620" y="308" width="34" height="18" rx="5"/><rect x="668" y="308" width="34" height="18" rx="5"/><rect x="716" y="308" width="34" height="18" rx="5"/><rect x="764" y="308" width="34" height="18" rx="5"/><rect x="860" y="308" width="34" height="18" rx="5"/><rect x="908" y="308" width="34" height="18" rx="5"/><rect x="956" y="308" width="34" height="18" rx="5"/><rect x="1004" y="308" width="34" height="18" rx="5"/><rect x="1100" y="308" width="34" height="18" rx="5"/><rect x="1148" y="308" width="34" height="18" rx="5"/></g>
+<path stroke="#97a2c4" stroke-width="2" d="M828 293v72M1070 293v72"/>
+</svg>
+<div><h1>Артикли в поездке</h1><p>a, an, the или ничего: разбираемся по дороге в Японию.</p></div>
+</header>
+<nav aria-label="Разделы" id="nav"></nav>
+<main id="main" tabindex="-1"></main>
+<script>{
+const $=s=>document.querySelector(s),main=$('#main');
+const TABS=[['rules','Схема'],['choose','Выбрать'],['texts','Диалоги'],['translate','Перевести']];
+// правило: [название, подсказка-вопрос]
+const R={
+det:['Уже есть my, this, two','Посмотри на слово рядом: место перед существительным уже занято?'],
+name:['Имена и названия','Это название страны, города или горы? Нужен ли ему артикль?'],
+the:['the: понятно, какой именно','Собеседник поймёт, о каком именно предмете речь?'],
+gen:['Много или не посчитать','Можно ли сказать об этом «один»? И речь о чём-то конкретном или вообще?'],
+one:['a / an: один из многих','Это один какой-то предмет из многих? Собеседник слышит о нём впервые?'],
+sound:['a или an по звуку','Произнеси следующее слово вслух: первый звук гласный или согласный?'],
+fix:['Готовые выражения','Это выражение запоминают целиком. Вспомни by train, at home, have breakfast.']};
+const STEPS=[
+['Понятно, какой именно?','Ставим the. Предмет такой один, его уже упоминали или всё ясно из ситуации.','the nearest station, the Wi-Fi password'],
+['Их много или это не посчитать?','Без артикля.','I love green tea. I want to buy souvenirs.'],
+['Это один из многих?','Ставим a, а перед гласным звуком an. Профессии тоже сюда.','a ticket, an umbrella, I’m a doctor']];
+const DEMO=[['Where is the nearest station?',0,'Ближайшая станция одна.'],['There’s a café here. The café is nice.',0,'Во втором предложении кафе уже знакомое.'],['I love green tea.',1,'Чай вообще, его не считают.'],['I’d like a window seat.',2,'Любое место у окна.']];
+const CH=[
+['I’m ___ doctor.','a','one','Профессия всегда с артиклем: I’m a doctor.'],
+['We’re flying to ___ Japan in April.','—','name','Страны обычно без артикля.'],
+['Hello! I have ___ reservation. My name is Anna.','a','one','Администратор слышит о брони впервые.'],
+['Excuse me, where is ___ nearest station?','the','the','Ближайшая станция одна.'],
+['Where is ___ my passport?','—','det','my уже занимает место артикля.'],
+['Excuse me, is there ___ ATM near here?','an','sound','Подойдёт любой банкомат, а ATM начинается со звука [eɪ]: an ATM.'],
+['There’s a café next to my hotel. ___ café opens at seven.','The','the','Второе упоминание: мы уже знаем, какое кафе.'],
+['We’re going to Kyoto by ___ train.','—','fix','by train, by bus, by plane: всегда без артикля.'],
+['I’d like ___ window seat, please.','a','one','Любое место у окна.'],
+['What’s ___ Wi-Fi password?','the','the','В отеле ясно, о каком пароле речь.'],
+['It’s raining. I need ___ umbrella.','an','sound','Какой-нибудь зонт, один. Первый звук гласный: an.'],
+['I want to buy ___ souvenirs for my friends.','—','gen','Сувениров несколько, и ещё неизвестно, каких. Можно и some souvenirs.']];
+const g=(a,r,e)=>({a,r,e});
+const TX=[
+['В отеле',[
+['— Hello! I have ',g('a','one','бронь упоминают впервые'),' reservation. My name is Anna.'],
+['— Welcome! Can I see ',g('—','det','your уже занимает место артикля'),' your passport, please?'],
+['— Sure. Is there ',g('a','one','какой-нибудь ресторан'),' restaurant in the hotel?'],
+['— Yes. ',g('The','the','ресторан уже упомянули'),' restaurant is on ',g('the','the','первый этаж один'),' first floor.'],
+['— Great. And what time do you serve ',g('—','fix','breakfast обычно без артикля'),' breakfast?'],
+['— From seven to ten.']]],
+['На вокзале',[
+['— Excuse me, how can I get to ',g('—','name','город, артикля нет'),' Kyoto?'],
+['— You can go by ',g('—','fix','by train без артикля'),' train. It’s very fast.'],
+['— Good. I need ',g('a','one','один какой-то билет'),' ticket for tomorrow.'],
+['— Would you like ',g('a','one','любое место у окна'),' window seat or ',g('an','sound','aisle звучит как [aɪl], первый звук гласный'),' aisle seat?'],
+['— Window, please. When is ',g('the','the','следующий поезд один'),' next train?'],
+['— At 9:15.']]]];
+// варианты: {x|y} раскрываются
+const TR=[
+['Я врач.','one','I’m a doctor.',['i am a doctor']],
+['Где ближайший банкомат?','the','Where is the nearest ATM?',['where is the {nearest|closest} {atm|cash machine}']],
+['Мы летим в Японию.','name','We’re flying to Japan.',['we are {flying|going} to japan','we fly to japan']],
+['Мне нужен зонт.','sound','I need an umbrella.',['i need an umbrella']],
+['Я не ем мясо.','gen','I don’t eat meat.',['i do not eat meat']],
+['Мы поедем на поезде.','fix','We’ll go by train.',['we {will|are going to} {go|travel} {|there }by train','we are {going|travelling|traveling} by train','we {will|are going to} take {the|a} train']]];
+const expand=s=>{const m=s.match(/\{([^{}]*)\}/);return m?m[1].split('|').flatMap(v=>expand(s.replace(m[0],()=>v))):[s.replace(/ +/g,' ').trim()]};
+const CYR={а:'a',е:'e',о:'o',с:'c',р:'p',х:'x',у:'y',т:'t',н:'h',к:'k',м:'m',в:'b',і:'i'};
+const norm=s=>s.toLowerCase().replace(/[а-яі]/g,c=>CYR[c]||c).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘`´]/g,"'").replace(/wi[- ]fi/g,'wifi').replace(/\b(i)'m\b/g,'$1 am').replace(/\b(we|you|they)'re\b/g,'$1 are').replace(/\b(where|what|there|it)'s\b/g,'$1 is').replace(/'ll\b/g,' will').replace(/'ve\b/g,' have').replace(/\bi'd\b/g,'i would').replace(/don't/g,'do not').replace(/\b(please|excuse me|hello|hi)\b/g,' ').replace(/[^a-z' ]/g,' ').replace(/ +/g,' ').trim();
+const bare=s=>s.replace(/\b(a|an|the)\b/g,' ').replace(/ +/g,' ').trim();
+const SETS={choose:CH.length,translate:TR.length};
+// a: первая попытка (1 верно, 0 нет); d: задание закончено; x: неверные варианты; i: текущий номер; t: выбор в диалогах; c: проверенные диалоги; w: переводы
+const KEY='anna-articles-v2',fresh=()=>({k:{},redo:[],fixed:{},a:{},d:{},x:{},i:{},t:{},c:{},w:{},demo:0});
+let S=fresh(),msg={};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+const why=(r,v)=>r==='sound'&&v!=='a'?'one':r;
+const ruleOf=id=>{if(S.k[id])return S.k[id];const[k,n,m]=id.split('-');return k==='choose'?CH[n][2]:k==='translate'?TR[n][1]:gaps(+n)[m].r};
+const gaps=n=>TX[n][1].flat().filter(p=>p.a);
+const after=(n,j)=>{const f=TX[n][1].flat();return f[f.indexOf(gaps(n)[j])+1].trim().split(' ')[0].replace(/[^\w-é]/g,'')};
+const first=(id,ok,r)=>{if(!(id in S.a)){S.a[id]=ok?1:0;if(r)S.k[id]=r}};
+const cur=k=>S.i[k]||0;
+const missed=()=>Object.keys(S.a).filter(id=>!S.a[id]&&!S.fixed[id]&&!id.startsWith('texts'));
+const redoNext=()=>{const id=S.redo.find(i=>!S.d[i]);if(!id){S.redo=[];if(tab()==='translate')draw();else location.hash='translate';return}const[k,n]=id.split('-');S.i[k]=+n;if(location.hash==='#'+k)draw();else location.hash=k};
+const dots=k=>`<div class="dots">${Array.from({length:SETS[k]},(_,n)=>{const id=k+'-'+n;return `<button data-dot="${k}-${n}" class="${S.d[id]?(S.a[id]===0?'bad':'good'):''}" ${n===cur(k)?'aria-current="true"':''} aria-label="Задание ${n+1}">${n+1}</button>`}).join('')}</div>`;
+const good=(t)=>`<div class="fb good" role="status"><p><b>Верно.</b> ${t}</p></div>`;
+const bad=(h,t)=>`<div class="fb" role="status"><p><b>${h}</b> ${t}</p></div>`;
+const foot=(k,id)=>{const last=cur(k)===SETS[k]-1;const nx=TABS[TABS.findIndex(t=>t[0]===k)+1];if(S.redo.includes(id)&&S.d[id]){const l=S.redo.filter(i=>!S.d[i]).length;return `<div class="row"><button class="go" data-redonext>${l?'Следующая ошибка, осталось '+l:'К итогу'}</button></div>`}if(last&&k==='translate')return '';return S.d[id]?`<div class="row">${last?`<button class="go" data-tab="${nx[0]}">Дальше: ${nx[1]}</button>`:'<button class="go" data-next="'+k+'">Следующее</button>'}</div>`:''};
+const V={
+rules:()=>`<h2>Три вопроса по порядку</h2>
+<div class="row">${DEMO.map((d,n)=>`<button data-demo="${n}" aria-pressed="${n===S.demo}">${d[0]}</button>`).join('')}</div>
+<div class="box" role="status"><p><span class="en">${DEMO[S.demo][0]}</span> ${DEMO[S.demo][2]}</p></div>
+<ol class="line">${STEPS.map((s,n)=>`<li class="${n<DEMO[S.demo][1]?'pass':n===DEMO[S.demo][1]?'stop':''}"><h3>${s[0]}</h3><p>${s[1]}</p><p class="en">${s[2]}</p></li>`).join('')}</ol>
+<div class="box"><h3>Обычно без артикля</h3><ul><li>Имена и названия: <span class="en">Japan, Kyoto</span></li><li>После my, this, two: <span class="en">my passport</span></li><li>Готовые выражения: <span class="en">by train, have breakfast</span></li></ul></div>
+<div class="row"><button class="go" data-tab="choose">Начать задания</button></div>`,
+choose(){const n=cur('choose'),id='choose-'+n,[q,a,r,e]=CH[n];return `<h2>Выбери артикль</h2><p>Прочерк значит, что артикль не нужен.</p>${dots('choose')}<p class="q">${q.replace('___',`<span class="gap">${S.d[id]?a:'…'}</span>`)}</p><div class="row">${opts(id,['a','an','the','—'])}</div>${fb(id,e,r)}${foot('choose',id)}`},
+texts:()=>`<h2>Диалоги</h2><p>Заполни пропуски и проверь весь текст сразу. Прочерк значит, что артикль не нужен.</p>`+TX.map(([h,ls],n)=>{let m=-1;const c=S.c[n],G=gaps(n),all=c&&G.every((p,j)=>S.t[n+'-'+j]===p.a.toLowerCase());
+return `<section class="text"><h3>${h}</h3>${ls.map(l=>`<p class="dlg">${l.map(p=>{if(!p.a)return p;m++;const k=n+'-'+m,v=S.t[k]||'',ok=v===p.a.toLowerCase();return `<select id="gap-${k}" data-gap="${k}" aria-label="Пропуск ${m+1}" class="${c&&v?(ok?'good':'bad'):''}">${['','a','an','the','—'].map(o=>`<option value="${o}" ${o===v?'selected':''}>${o||'…'}</option>`).join('')}</select>`}).join('')}</p>`).join('')}
+<div class="row"><button class="go" data-check="${n}">Проверить</button>${c?`<button data-show="${n}">Показать ответы</button>`:''}</div>
+${msg['t'+n]||(all?good('Весь текст заполнен правильно. Прочитай его вслух.'):'')}</section>`}).join('')+`<div class="row"><button class="go" data-tab="translate">Дальше: Перевести</button></div>`,
+translate(){const n=cur('translate'),id='translate-'+n,t=TR[n];return `<h2>Переведи</h2><p>Напиши фразу по-английски целиком. Заглавные буквы и точки не важны.</p>${dots('translate')}<p class="q">${t[0]}</p><form data-tr="${n}"><label for="tr-${n}">Твой перевод</label><input id="tr-${n}" autocomplete="off" autocapitalize="off" spellcheck="false" lang="en" value="${esc(S.w[n]||'')}"><div class="row"><button class="go">Проверить</button>${S.d[id]?'':'<button type="button" data-give="'+n+'">Показать ответ</button>'}</div></form>${msg[id]||(S.d[id]?bad('Образец:',`<span class="en">${t[2]}</span>`):'<div class="fb"></div>')}${foot('translate',id)}${TR.every((_,j)=>S.d['translate-'+j])&&!S.redo.length?sum():''}`}};
+const total=()=>{const by={},v=Object.values(S.a);for(const id in S.a){const q=ruleOf(id);(by[q]??=[0,0])[1]++;by[q][0]+=S.a[id]}
+const w=Object.keys(by).filter(k=>by[k][0]<by[k][1]).sort((a,b)=>by[a][0]/by[a][1]-by[b][0]/by[b][1]).map(k=>R[k][0]);return `С первой попытки ${v.reduce((a,b)=>a+b,0)} из ${v.length}. `+(w.length?'Повторить: '+w.slice(0,2).join('; ')+'.':'Ошибок нет.')};
+const sum=()=>`<div class="box"><h3>Итог</h3><p>${total()}</p></div><div class="row">${missed().length?`<button class="go" data-redo>Повторить ошибки: ${missed().length}</button>`:''}<button data-copy>Скопировать для преподавателя 👉👈</button><button data-reset>${msg.reset?'Точно стереть всё?':'Начать заново'}</button></div><p role="status">${msg.copy||''}</p>`;
+const opts=(id,o)=>o.map(v=>`<button data-opt="${v}" data-id="${id}" ${S.d[id]||(S.x[id]||[]).includes(v)?'disabled':''}>${v}</button>`).join('');
+const fb=(id,e,r)=>S.d[id]?(S.a[id]?good(e):bad('Правильный ответ:',e)):S.x[id]?.length?bad('Пока нет.',R[id.startsWith('choose')?why(r,S.x[id].at(-1)):r][1]):'<div class="fb"></div>';
+const tab=()=>TABS.some(t=>'#'+t[0]===location.hash)?location.hash.slice(1):'rules';
+const draw=()=>{const t=tab();$('#nav').innerHTML=TABS.map(([k,n])=>`<a href="#${k}" ${k===t?'aria-current="page"':''}>${n}</a>`).join('');main.innerHTML=V[t]();save()};
+const answer=(id,v,ok,max)=>{const r=ruleOf(id);first(id,ok,!ok&&id.startsWith('choose')?why(r,v):0);if(ok){S.d[id]=1;if(S.redo.includes(id)&&!S.x[id])S.fixed[id]=1}else{(S.x[id]??=[]).push(v);if(S.x[id].length>=max)S.d[id]=1}};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const D=b.dataset;let focus;
+if(!('reset'in D))msg.reset=0;
+if(D.tab){location.hash=D.tab;return}
+if('redo'in D){S.redo=missed();S.redo.forEach(i=>{delete S.d[i];delete S.x[i];msg[i]='';if(i.startsWith('translate'))S.w[i.split('-')[1]]=''});redoNext();return}
+if('redonext'in D){redoNext();return}
+if(D.demo)S.demo=+D.demo,focus=`[data-demo="${D.demo}"]`;
+else if(D.dot){const[k,n]=D.dot.split('-');S.i[k]=+n;focus=`[data-dot="${D.dot}"]`}
+else if(D.next){S.i[D.next]=cur(D.next)+1;focus=D.next==='translate'?'#main input':`#main .q ~ .row button, #main .tok`}
+else if(D.opt){const[k,n]=D.id.split('-');const a=CH[n][1].toLowerCase();answer(D.id,D.opt,D.opt===a,2);focus='[data-next],[data-opt]:enabled'}
+else if(D.check){const n=+D.check,G=gaps(n);if(G.some((p,j)=>!S.t[n+'-'+j]))msg['t'+n]=bad('Есть пустые пропуски.','Заполни все, даже если не уверена.');
+else{S.c[n]=1;const w=[];G.forEach((p,j)=>{const v=S.t[n+'-'+j],ok=v===p.a.toLowerCase(),q=why(p.r,v);first(`texts-${n}-${j}`,ok,ok?0:q);if(!ok)w.push(`<li><span class="en">… ${after(n,j)}</span>: ${R[q][1]}</li>`)});msg['t'+n]=w.length?`<div class="fb" role="status"><b>Исправь: ${w.length}.</b><ul>${w.join('')}</ul></div>`:''}focus=`[data-check="${n}"]`}
+else if(D.show){const n=+D.show,G=gaps(n),w=G.map((p,j)=>S.t[n+'-'+j]!==p.a.toLowerCase()?`<li><span class="en">${p.a} ${after(n,j)}</span>: ${p.e}</li>`:'').join('');G.forEach((p,j)=>S.t[n+'-'+j]=p.a.toLowerCase());if(w)msg['t'+n]=`<div class="fb" role="status"><b>Разбор:</b><ul>${w}</ul></div>`;focus=`[data-check="${n}"]`}
+else if(D.give){const id='translate-'+D.give;first(id,false);S.d[id]=1;msg[id]='';focus='[data-next],[data-redonext],[data-redo],[data-copy]'}
+else if('copy'in D){const t='Артикли в поездке. '+total();const say=m=>{msg.copy=m;draw();msg.copy=''};navigator.clipboard?.writeText(t).then(()=>say('Скопировано.'),()=>say('Не получилось скопировать. Сделай скриншот итога.'))??say('Не получилось скопировать. Сделай скриншот итога.');return}
+else if('reset'in D){if(msg.reset){S=fresh();msg={}}else msg.reset=1;focus='[data-reset],[data-tab]'}
+else return;
+draw();if(focus)$(focus)?.focus({preventScroll:true})});
+document.addEventListener('change',e=>{const k=e.target.dataset.gap;if(k){S.t[k]=e.target.value;const n=k.split('-')[0];e.target.className='';msg['t'+n]='';save()}});
+document.addEventListener('input',e=>{if(e.target.id.startsWith('tr-')){S.w[e.target.id.slice(3)]=e.target.value;save()}});
+document.addEventListener('submit',e=>{e.preventDefault();const n=+e.target.dataset.tr,t=TR[n],id='translate-'+n,v=norm(S.w[n]||'');if(!v)return;const all=t[3].flatMap(expand);let focus='#main input';
+if(all.includes(v)){first(id,true);S.d[id]=1;if(S.redo.includes(id)&&!S.x[id])S.fixed[id]=1;msg[id]=good(`<span class="en">${t[2]}</span>`);focus='[data-next],[data-redonext],[data-redo],[data-copy]'}
+else if(all.some(a=>bare(a)===bare(v))){const q=t[1]==='sound'&&!/\ba (umbrella|aisle)/.test(v)?'one':t[1];first(id,false,q);(S.x[id]??=[]).push(1);msg[id]=bad('Слова верные, проверь артикли.',R[q][1])}
+else msg[id]=bad('Такого варианта у меня нет.','Проверь слова или открой ответ и сравни. Возможно, твой перевод тоже подходит, спроси преподавателя.');
+draw();$(focus)?.focus({preventScroll:true})});
+addEventListener('hashchange',()=>{draw();$('#nav').scrollIntoView();$('#nav [aria-current]')?.scrollIntoView({block:'nearest',inline:'center'})});
+const start=d=>{let o=d?.S;if(!o)try{o=JSON.parse(localStorage.getItem(KEY))}catch{}S=Object.assign(fresh(),o||{});draw()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({S}));hot?.ready?hot.ready(start):start(hot?.data);
+}</script></body></html>
